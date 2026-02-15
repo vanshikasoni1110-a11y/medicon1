@@ -135,10 +135,12 @@ print("average is :",avr)'''
 "slicing"
 # str  = "vansh"
 # print(str[0:len(str)])
-"negative index"
+# str = "vanshika"
+# print(str[1:7])
+# "negative index"
 # str = "vansh"
 # print(str[-5:-2])
-# str = "i am studying in btech"
+# str = "i am studying in sage university"
 # str = str.capitalize()
 # print(str)
 # print(str.replace("i","a"))
@@ -225,10 +227,10 @@ print("average is :",avr)'''
 # else:
 #     print("not the multiple")
 "lists and tuples"
-marks = [23,45,67,89]  
-print(marks)
-print(type(marks))
-marks
+# marks = [23,45,67,45]  
+# print(marks)
+# print(type(marks))
+
 
 
 
