@@ -7,7 +7,6 @@ emergency_symptoms = [
     "saans", "breath", "chest pain",
     "bleeding", "behosh", "unconscious"
 ]
-hii
 emergency = False
 for symptom in emergency_symptoms:
     if symptom in problem.lower():
